@@ -1,0 +1,6 @@
+{
+  "python.defaultInterpreterPath": "D:\\Self Learning Projects\\DL Projects with Python\\venv\\Scripts\\python.exe",
+  "python.terminal.activateEnvironment": true,
+  "python.condaPath": "C:\\ProgramData\\anaconda3\\Scripts\\conda.exe",
+  "terminal.integrated.defaultProfile.windows": "Command Prompt"
+}
